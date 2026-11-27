@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ilha Dinâmica</string>
+    <string name="accessibility_label">Ilha Dinâmica (sobreposição)</string>
+    <string name="accessibility_summary">Desenha a ilha em volta da câmera, por cima da barra de status.</string>
+    <string name="accessibility_description">A Ilha Dinâmica usa este serviço apenas para desenhar a ilha por cima da barra de status, em volta da câmera frontal, e para saber qual app está aberto (para não repetir a notificação do próprio app). O conteúdo da tela NÃO é lido nem enviado para lugar nenhum.</string>
+</resources>
